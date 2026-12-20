@@ -2,7 +2,7 @@
 
 A local task board and monthly calendar for Obsidian. Unlimited tasks and projects, no account, network access or activation required. Data remains in Markdown files in your vault.
 
-![Task board — organize work by planned date](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F14874&w=3840&q=75)
+![Task board — organize work by planned date](https://raw.githubusercontent.com/novmi111-hash/my-project-tasks/main/screenshots/board.webp)
 
 ## Quick start
 
@@ -15,19 +15,19 @@ A local task board and monthly calendar for Obsidian. Unlimited tasks and projec
 
 ### Monthly calendar — planned dates and deadlines
 
-![Monthly calendar — planned dates and deadlines](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F14875&w=3840&q=75)
+![Monthly calendar — planned dates and deadlines](https://raw.githubusercontent.com/novmi111-hash/my-project-tasks/main/screenshots/calendar.webp)
 
 ### Task editor — priorities and recurring tasks
 
-![Task editor — priorities and recurring tasks](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F14876&w=3840&q=75)
+![Task editor — priorities and recurring tasks](https://raw.githubusercontent.com/novmi111-hash/my-project-tasks/main/screenshots/task-editor.webp)
 
 ### Projects — group tasks and choose colors
 
-![Projects — group tasks and choose colors](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F14877&w=3840&q=75)
+![Projects — group tasks and choose colors](https://raw.githubusercontent.com/novmi111-hash/my-project-tasks/main/screenshots/projects.webp)
 
 ### Settings — language and optional board columns
 
-![Settings — language and optional board columns](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F14878&w=3840&q=75)
+![Settings — language and optional board columns](https://raw.githubusercontent.com/novmi111-hash/my-project-tasks/main/screenshots/settings.webp)
 
 </details>
 
